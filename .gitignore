@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+dataset/raw/*.csv
+dataset/processed/*.csv
+models/*.joblib
+models/*.json
+reports/generated/
+screenshots/generated/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
