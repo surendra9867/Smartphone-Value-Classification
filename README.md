@@ -56,6 +56,10 @@ app.py                 Streamlit prediction interface
 train.py               End-to-end training pipeline
 ~~~
 
+## Automated GitHub Actions
+- The tests workflow runs unit tests on pushes and pull requests to main.
+- The training workflow runs when relevant project files change or when manually started from the Actions tab. It trains/evaluates the models and uploads a smartspec-training-results artifact containing model files, evaluation metrics, and EDA charts.
+
 ## Commands
 - python train.py – download, clean, train, compare, and save artifacts.
 - streamlit run app.py – launch the prediction interface after training.
