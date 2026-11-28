@@ -15,7 +15,7 @@ def main():
  CLEAN_PATH.parent.mkdir(parents=True,exist_ok=True); data.to_csv(CLEAN_PATH,index=False)
  print(f"Raw rows: {len(raw)} | Valid categorized rows: {len(data)}")
  print(data["price_category"].value_counts().to_string())
-    run_eda()
+ run_eda()
  scores,best=train_and_evaluate(data)
  print("\nModel comparison:\n",scores.to_string(index=False))
  print(f"\nBest model: {best}. Artifacts saved in models/ and reports/generated/.")
