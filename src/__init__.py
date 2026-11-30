@@ -1,1 +1,0 @@
-"""SmartSpec source package."""
