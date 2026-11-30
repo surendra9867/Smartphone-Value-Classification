@@ -27,7 +27,6 @@ The notebook downloads `smartphone_cleaned_v5.csv` directly from Kaggle at runti
 7. Tune Random Forest using cross-validation.
 8. Evaluate on held-out test data.
 9. Discuss ethics, limitations and future scope.
-10. Generate a report draft and PowerPoint using the actual run results.
 
 ## Project-defined price categories
 
@@ -41,12 +40,9 @@ These thresholds are defined for this project, not official market definitions.
 ## Run the project
 
 1. Open the Colab notebook using the badge above.
-2. Download your Kaggle API token from Kaggle → Settings → API → Create New Token.
-3. Run the notebook from the first cell and upload `kaggle.json` when prompted.
-4. Run all cells in order.
-5. Download the generated model, metrics, report draft and presentation.
+2. Run the notebook from the first cell. The `kagglehub` cell downloads the dataset automatically; no Kaggle API token upload is required.
+3. Run all cells in order and review the actual outputs.
 
-**Security:** Never commit `kaggle.json` or share your API token.
 
 ## Repository structure
 
