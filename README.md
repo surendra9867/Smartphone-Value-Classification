@@ -1,68 +1,62 @@
-# SmartSpec: ML-Based Smartphone Price Category Classification
+# SmartSpec – ML-Based Smartphone Price Category Classification
 
-SmartSpec is a supervised machine-learning project that predicts an Indian smartphone's price segment from its specifications.
+**Course:** CSD 302 – Machine Learning  
+**Main workspace:** Google Colab  
+**Task:** Supervised multi-class classification of Indian smartphone price categories.
 
-## Project phases
-1. Define the classification problem and objectives.
-2. Download and inspect the Indian smartphone dataset.
-3. Clean data, handle invalid prices, and remove duplicates.
-4. Perform exploratory data analysis.
-5. Create price categories from INR prices.
-6. Train and compare Logistic Regression, Decision Tree, and Random Forest.
-7. Evaluate accuracy, weighted precision, recall, F1-score, and confusion matrix.
-8. Deploy the selected pipeline with Streamlit.
-9. Document results, limitations, and viva explanations.
+## Open the complete Google Colab notebook
 
-## Price categories
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/surendra9867/Smartphone-Value-Classification/blob/main/notebooks/SmartSpec_End_to_End.ipynb)
+
+Notebook: [notebooks/SmartSpec_End_to_End.ipynb](notebooks/SmartSpec_End_to_End.ipynb)
+
+## Dataset – Kaggle
+
+[Smartphone Models Dataset – Kaggle](https://www.kaggle.com/datasets/abdurrahman22224/smartphone-new-data)
+
+The public dataset mirror reports 980 records and the CSV file smartphone_cleaned_v5.csv. The notebook downloads the dataset from Kaggle at runtime using the Kaggle API. Check the current Kaggle licence and terms before redistribution; the public mirror currently reports the licence as unknown.
+
+## Workflow (CSD 302 guidelines)
+
+1. Problem framing and objectives.
+2. Public dataset collection from Kaggle.
+3. Data inspection and cleaning.
+4. Exploratory data analysis and visualizations.
+5. Feature engineering and target-category creation.
+6. Preprocessing: imputation, encoding, scaling and stratified split.
+7. Compare Logistic Regression, Decision Tree and Random Forest.
+8. Hyperparameter tuning with RandomizedSearchCV and cross-validation.
+9. Held-out evaluation: accuracy, balanced accuracy, weighted precision/recall/F1, macro F1, classification report and confusion matrix.
+10. Ethics, limitations, conclusion and future scope.
+
+## Price classes
+
 - Budget: up to ₹10,000
 - Mid-range: ₹10,001–₹20,000
 - Upper-mid-range: ₹20,001–₹40,000
 - Premium: above ₹40,000
 
-These are project-defined thresholds, not official industry standards. Review category counts after loading the data.
+These are project-defined thresholds. The notebook prints actual category counts after downloading the dataset.
 
-## Dataset
-Default source: [Indian Smartphone Specifications – cleaned dataset](https://github.com/abhinavflac/smartphone-specs-india), file data/processed/smartphones_cleaned.csv. The source repository describes 758 cleaned Indian smartphone records and a CC0-1.0 license. The download script saves a local copy to dataset/raw/. Check upstream source and license before redistribution.
+## Run in Google Colab
 
-## Windows setup
-~~~powershell
-py -m venv .venv
-.venv\Scripts\activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-python train.py
-streamlit run app.py
-~~~
+1. Open the Colab badge above.
+2. Sign in to Kaggle and download your API token from Kaggle → Settings → API → Create New Token.
+3. Run the notebook from the first cell. When prompted, upload kaggle.json.
+4. Run every cell in order. The notebook downloads the Kaggle CSV, explores, cleans, trains, tunes and evaluates models.
+5. Download the metrics and model outputs from the final cells.
+6. Fill the report and presentation outline using your actual Colab results.
 
-If automatic download fails, manually download the CSV from the source repository and save it as dataset/raw/smartphones_cleaned.csv.
+**Security:** Never upload kaggle.json to GitHub. The token is used only in the temporary Colab runtime.
 
-## Safeguards and limitations
-- Price is used only to create the target label and is excluded from model inputs to prevent target leakage.
-- Imputation and encoding are fitted inside the model pipeline.
-- Evaluation results are generated locally; no accuracy is promised in advance.
-- The model predicts a broad category, not an exact current retail price.
-- Dataset size, class imbalance, seller offers, date, and phone variants can affect predictions.
+## Deliverables
 
-## Project structure
-~~~text
-dataset/raw/          Original downloaded CSV
-dataset/processed/    Cleaned and categorized CSV
-notebooks/            Notebook workflow guidance
-src/                  Reusable Python modules
-models/               Trained model and metadata (generated locally)
-reports/               Project plan and generated evaluation results
-tests/                 Basic unit tests
-app.py                 Streamlit prediction interface
-train.py               End-to-end training pipeline
-~~~
+- [Complete Colab notebook](notebooks/SmartSpec_End_to_End.ipynb)
+- [Final report template](reports/FINAL_REPORT_TEMPLATE.md)
+- [Presentation slide outline](presentation/SLIDE_OUTLINE.md)
+- [Viva questions](reports/VIVA_QUESTIONS.md)
+- [Dataset card](reports/DATASET_CARD.md)
 
-## Automated GitHub Actions
-- The tests workflow runs unit tests on pushes and pull requests to main.
-- The training workflow runs when relevant project files change or when manually started from the Actions tab. It trains/evaluates the models and uploads a smartspec-training-results artifact containing model files, evaluation metrics, and EDA charts.
+## Academic integrity
 
-## Commands
-- python train.py – download, clean, train, compare, and save artifacts.
-- streamlit run app.py – launch the prediction interface after training.
-- python -m unittest discover -s tests – run basic tests.
-
-Use this project as a learning project. Be ready to explain dataset selection, preprocessing, leakage prevention, algorithms, metrics, and limitations.
+This repository provides a reproducible project workflow, not fabricated model results. Run it yourself, inspect the outputs, interpret actual metrics and write your own conclusions. No accuracy score is promised. The model predicts a broad category, not a live or exact retail price.
