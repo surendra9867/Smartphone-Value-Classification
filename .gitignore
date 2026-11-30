@@ -14,3 +14,10 @@ screenshots/generated/
 Thumbs.db
 .vscode/
 .idea/
+
+# Kaggle credentials and Colab outputs
+kaggle.json
+**/kaggle.json
+/content/
+SmartSpec_outputs/
+*.joblib
