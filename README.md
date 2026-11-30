@@ -45,7 +45,7 @@ These are project-defined thresholds. The notebook prints actual category counts
 3. Run the notebook from the first cell. When prompted, upload kaggle.json.
 4. Run every cell in order. The notebook downloads the Kaggle CSV, explores, cleans, trains, tunes and evaluates models.
 5. Download the metrics and model outputs from the final cells.
-6. Fill the report and presentation outline using your actual Colab results.
+6. Run the final notebook cells to generate a report draft and PowerPoint presentation from the actual Colab results, then review and personalize them.
 
 **Security:** Never upload kaggle.json to GitHub. The token is used only in the temporary Colab runtime.
 
