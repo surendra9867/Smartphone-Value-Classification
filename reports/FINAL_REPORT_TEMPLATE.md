@@ -1,46 +1,53 @@
-# SmartSpec – Final Project Report
+# SmartSpec – CSD 302 Course Project Report
 
-## 1. Introduction
-Introduce smartphone price-category classification and why specifications can be useful for understanding market segments.
+Complete this report after running the Google Colab notebook. Replace bracketed placeholders with your observed outputs. Do not invent model results.
 
-## 2. Problem Statement
-Describe the challenge of mapping smartphone hardware/software specifications to a broad INR price segment.
+## 1. Project information
+- Title: SmartSpec: ML-Based Smartphone Price Category Classification
+- Course: CSD 302 – Machine Learning
+- Student: [Your name]
+- Registration number: [Your registration number]
+- Environment: Google Colab
+
+## 2. Problem statement
+[Explain classifying Indian smartphones into broad price categories using technical specifications.]
 
 ## 3. Objectives
-- Collect Indian smartphone specifications and prices.
-- Clean and inspect the dataset.
-- Analyze price and specification patterns.
-- Create four price classes.
-- Train and compare classification algorithms.
-- Evaluate the best model.
-- Build a Streamlit prediction interface.
+[List the objectives from the notebook in your own words.]
 
-## 4. Dataset Description
-Record source, license, number of rows and columns, important features, missing values, duplicates, and observed price range. Use the generated evaluation JSON for final post-cleaning counts.
+## 4. Dataset description
+- Source: [Kaggle Smartphone Models Dataset](https://www.kaggle.com/datasets/abdurrahman22224/smartphone-new-data)
+- Public mirror preview: 980 records
+- File: smartphone_cleaned_v5.csv
+- Target: price category derived from price (INR)
+- Features: brand, processor, RAM, storage, battery, display, camera, connectivity and OS.
+- Licence: [Check and state the current Kaggle licence before submission or redistribution.]
+- Rows after cleaning: [Actual output]
+- Missing values: [Actual inspection and handling]
 
-## 5. Data Preprocessing
-Explain numeric price conversion, invalid-price removal, duplicate handling, imputation, categorical encoding, and train/test split.
+## 5. Data preprocessing
+Explain column-name standardization, price conversion, invalid-price removal, exact duplicate removal, resolution parsing, imputation, encoding, scaling and stratified train/test split.
 
-## 6. Exploratory Data Analysis
-Insert the generated charts from screenshots/generated/: price_distribution.png, price_categories.png, ram_vs_price.png, and top_brands.png. Explain what each chart shows.
+## 6. Exploratory data analysis
+Insert notebook screenshots and discuss price distribution, category counts, brand distribution, RAM/storage comparisons and numeric correlations. Use only patterns supported by your charts.
 
-## 7. Feature Engineering
-Explain target creation and the four price bands. State clearly that price_inr and model identifiers are not included in model inputs.
+## 7. Feature engineering
+Explain the four project-defined price bands. State that price, target category, model identifier and rating are excluded from predictors. Explain target leakage.
 
-## 8. Algorithms
-Explain Logistic Regression, Decision Tree, and Random Forest in simple terms.
+## 8. Algorithms and tuning
+Describe Logistic Regression, Decision Tree and Random Forest. Explain RandomizedSearchCV, five-fold cross-validation and weighted F1 selection.
 
-## 9. Results and Evaluation
-Copy the actual metrics from reports/generated/model_comparison.csv and reports/generated/evaluation.json after running train.py. Do not invent accuracy values.
+## 9. Results and evaluation
+Insert the actual model comparison table, classification report, confusion matrix and feature-importance chart. Report accuracy, balanced accuracy, weighted precision, weighted recall, weighted F1, macro F1, best CV score and best parameters. Explain model choice using actual test results.
 
-## 10. Application
-Add screenshots of the Streamlit input form and prediction output.
+## 10. Ethics and responsible use
+Discuss market coverage bias, changing prices, brand proxies, missing-data bias, dataset licence and responsible interpretation.
 
-## 11. Conclusion
-Summarize the actual model comparison and what the project demonstrates.
+## 11. Limitations and future scope
+Discuss dataset coverage, time sensitivity, project-defined thresholds and external validation. Suggest newer data and additional models.
 
-## 12. Limitations and Future Scope
-Discuss dataset size, class imbalance, changing market prices, broader data collection, cross-validation, and model improvements.
+## 12. Conclusion
+[Write a conclusion based on actual held-out results.]
 
 ## 13. References
-Cite the dataset source repository and relevant Python/scikit-learn/Streamlit documentation.
+List the Kaggle dataset, Kaggle documentation and scikit-learn documentation.
